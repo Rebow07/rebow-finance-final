@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "rebow-finance",
+    "slug": "rebow-finance",
+    "scheme": "rebowfinance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D1A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rebow.finance"
+    },
+    "android": {
+      "package": "com.rebow.finance",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0D1A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#FFD54F",
+          "sounds": [],
+          "androidMode": "default",
+          "androidCollapsedTitle": "Rebow Finance"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "86bc23f9-5b4f-418f-9b0a-28ed07990d82"
+      }
+    }
+  }
+}
